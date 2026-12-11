@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">XiaoYanz Cinema</string>
+    <string name="mode_live">LIVE</string>
+    <string name="mode_pro">PRO</string>
+    <string name="mode_photo">FOTO</string>
+    <string name="mode_portrait">POTRET</string>
+    <string name="mode_cinematic">CINEMA</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="settings_title">Pengaturan Kamera</string>
+    <string name="gallery_title">Galeri XiaoYanz</string>
+    <string name="permission_camera_title">Akses Kamera &amp; Mikrofon Diperlukan</string>
+    <string name="permission_camera_desc">XiaoYanz Cinema membutuhkan akses kamera utama (ID 0) dan mikrofon untuk merekam foto, video 4K, dan video sinematik.</string>
+    <string name="permission_grant_cta">Izinkan Akses</string>
+    <string name="cd_shutter">Tombol rana</string>
+    <string name="cd_gallery">Buka galeri</string>
+    <string name="cd_settings">Buka pengaturan</string>
+    <string name="cd_flash">Mode flash</string>
+    <string name="cd_timer">Timer rana</string>
+    <string name="cd_back">Kembali</string>
+</resources>

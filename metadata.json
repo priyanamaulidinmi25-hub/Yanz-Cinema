@@ -1,0 +1,6 @@
+{
+  "name": "XiaoYanz Cinema",
+  "description": "Pro cinema & AI bokeh camera app tailored for Oppo Find X3 Pro (CPH2173) with Liquid Glass UI, Pro RAW/Manual controls, Portrait, Cinematic 1080p30 bokeh, and Live Photo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
